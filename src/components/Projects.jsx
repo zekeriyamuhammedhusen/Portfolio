@@ -72,7 +72,7 @@ const Projects = () => {
       <div className="project-grid">
         {featuredProjects.map((project, index) => (
           <Reveal key={project.title} delay={index * 120}>
-            <article className="project-card glass-panel">
+            <article className={`project-card project-card-${index + 1} glass-panel`}>
               
               {/* Colored Card Banner with Icon */}
               <div className="project-banner">

@@ -1,8 +1,8 @@
 import React, { useState, useEffect, useMemo } from "react";
-import { Link } from "react-router-dom";
 import { portfolioMeta } from "../data/portfolioData";
 import Reveal from "./Reveal";
-import zakImage from "../resource/zak.png";
+import zakImage from "../resource/zak.jpg";
+import { navigateToSection, sectionRoutes } from "../utils/sectionNavigation";
 
 const Home = () => {
   const words = useMemo(() => [
@@ -51,7 +51,20 @@ const Home = () => {
     <section className="hero-section section-wrap" id="home">
       <div className="hero-container">
 
-        <Reveal>
+        <Reveal className="hero-right-reveal">
+          <div className="hero-right">
+            <div className="hero-image-frame">
+              <span className="hero-image-glow" aria-hidden="true" />
+              <img
+                src={zakImage}
+                alt={portfolioMeta.name}
+                className="hero-photo"
+              />
+            </div>
+          </div>
+        </Reveal>
+
+        <Reveal className="hero-left-reveal" delay={120}>
           <div className="hero-left glass-panel">
 
             <div className="hero-badge">
@@ -75,14 +88,22 @@ const Home = () => {
             </p>
 
             <div className="hero-buttons">
-              <Link to="/projects" className="btn-primary">
+              <a
+                href={sectionRoutes.projects}
+                className="btn-primary"
+                onClick={(event) => navigateToSection(event, "projects")}
+              >
                 View Projects
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-              </Link>
+              </a>
 
-              <Link to="/contact" className="btn-secondary">
+              <a
+                href={sectionRoutes.contact}
+                className="btn-secondary"
+                onClick={(event) => navigateToSection(event, "contact")}
+              >
                 Hire Me
-              </Link>
+              </a>
             </div>
 
             {/* Interactive Stats Cards */}
@@ -101,37 +122,6 @@ const Home = () => {
               </div>
             </div>
 
-          </div>
-        </Reveal>
-
-        <Reveal delay={120}>
-          <div className="hero-right">
-            
-            {/* Animated Floating Technology Badges */}
-            <div className="tech-badge-floating tech-badge-1" title="React.js">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><ellipse cx="12" cy="12" rx="11" ry="4.2" transform="rotate(30 12 12)" /><ellipse cx="12" cy="12" rx="11" ry="4.2" transform="rotate(90 12 12)" /><ellipse cx="12" cy="12" rx="11" ry="4.2" transform="rotate(150 12 12)" /><circle cx="12" cy="12" r="2" /></svg>
-            </div>
-            
-            <div className="tech-badge-floating tech-badge-2" title="Node.js">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /></svg>
-            </div>
-
-            <div className="tech-badge-floating tech-badge-3" title="MongoDB">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
-            </div>
-
-            <div className="tech-badge-floating tech-badge-4" title="JavaScript">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 18l6-6-6-6M8 6L2 12l6 6" /></svg>
-            </div>
-
-            <div className="hero-image-frame">
-              <span className="hero-image-glow" aria-hidden="true" />
-              <img
-                src={zakImage}
-                alt={portfolioMeta.name}
-                className="hero-photo"
-              />
-            </div>
           </div>
         </Reveal>
 

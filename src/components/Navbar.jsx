@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { portfolioMeta } from "../data/portfolioData";
 import SocialLinks from "./SocialLinks";
+import { navigateToSection, sectionRoutes } from "../utils/sectionNavigation";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -13,6 +14,14 @@ const Navbar = () => {
   const closeMenu = () => {
     setMenuOpen(false);
   };
+
+  useEffect(() => {
+    document.body.classList.toggle("menu-open", menuOpen);
+
+    return () => {
+      document.body.classList.remove("menu-open");
+    };
+  }, [menuOpen]);
 
   // ScrollSpy logic to highlight the active section link on scroll
   useEffect(() => {
@@ -46,7 +55,11 @@ const Navbar = () => {
       <div className="site-nav-inner">
         
         {/* Logo / Brand */}
-        <a href="#home" className="brand" onClick={closeMenu}>
+        <a
+          href={sectionRoutes.home}
+          className="brand"
+          onClick={(event) => navigateToSection(event, "home", closeMenu)}
+        >
           <span className="brand-dot" aria-hidden="true"></span>
           {portfolioMeta.name}
         </a>
@@ -58,9 +71,9 @@ const Navbar = () => {
         >
           <li>
             <a
-              href="#home"
+              href={sectionRoutes.home}
               className={activeSection === "home" ? "active" : ""}
-              onClick={closeMenu}
+              onClick={(event) => navigateToSection(event, "home", closeMenu)}
             >
               Home
             </a>
@@ -68,9 +81,9 @@ const Navbar = () => {
 
           <li>
             <a
-              href="#about"
+              href={sectionRoutes.about}
               className={activeSection === "about" ? "active" : ""}
-              onClick={closeMenu}
+              onClick={(event) => navigateToSection(event, "about", closeMenu)}
             >
               About
             </a>
@@ -78,9 +91,9 @@ const Navbar = () => {
 
           <li>
             <a
-              href="#projects"
+              href={sectionRoutes.projects}
               className={activeSection === "projects" ? "active" : ""}
-              onClick={closeMenu}
+              onClick={(event) => navigateToSection(event, "projects", closeMenu)}
             >
               Projects
             </a>
@@ -88,9 +101,9 @@ const Navbar = () => {
 
           <li>
             <a
-              href="#skills"
+              href={sectionRoutes.skills}
               className={activeSection === "skills" ? "active" : ""}
-              onClick={closeMenu}
+              onClick={(event) => navigateToSection(event, "skills", closeMenu)}
             >
               Skills
             </a>
@@ -98,9 +111,9 @@ const Navbar = () => {
 
           <li>
             <a
-              href="#contact"
+              href={sectionRoutes.contact}
               className={activeSection === "contact" ? "active" : ""}
-              onClick={closeMenu}
+              onClick={(event) => navigateToSection(event, "contact", closeMenu)}
             >
               Contact
             </a>
@@ -111,9 +124,9 @@ const Navbar = () => {
         <div className="nav-actions">
           <SocialLinks compact className="nav-socials" />
           <a
-            href="#contact"
+            href={sectionRoutes.contact}
             className="nav-cta"
-            onClick={closeMenu}
+            onClick={(event) => navigateToSection(event, "contact", closeMenu)}
           >
             Hire Me
           </a>
