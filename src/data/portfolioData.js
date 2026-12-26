@@ -1,6 +1,5 @@
 export const portfolioMeta = {
   name: 'Zekeriya Muhammedhusen',
-  role: ' MERN Stack Developer',
   location: 'Addis Ababa, Ethiopia',
   email: 'zakm01163@gmail.com',
   phone: '+251964020334',
@@ -9,8 +8,8 @@ export const portfolioMeta = {
   facebook: 'https://web.facebook.com/zakariya.m.husen',
   instagram: 'https://www.instagram.com/zakiman_mu/',
   summary:
-    'Full Stack Developer specializing in the MERN stack. I build high-performance RESTful APIs, responsive user interfaces, and scalable database-driven web applications.',
-  education: "Bachelor's Degree in Computer Science - Wollo University",
+    "I'm a Computer Science graduate and MERN stack developer focused on building responsive web applications, RESTful APIs, and MongoDB-backed features with React, Node.js, and Express.",
+  education: "Bachelor's degree in Computer Science, Wollo University",
 };
 
 export const socialLinks = [
@@ -26,12 +25,8 @@ export const LIVE_LINK_PLACEHOLDERS = [
   "https://crud-frontend-l7bz.onrender.com/",
   "https://abugida-frontend-i304.onrender.com",
   "https://zekeriyamuhammedhusen.github.io/Netflix-clone/",
-  "https://your-live-link-here.com/project-5",
-  "https://your-live-link-here.com/project-6",
-  "https://your-live-link-here.com/project-7",
-  "https://your-live-link-here.com/project-8",
-  "https://your-live-link-here.com/project-9",
-  "https://your-live-link-here.com/project-10"
+  "https://egc.zakdev.me",
+  "https://codveda-fullstack-internship-zak.vercel.app"
 ];
 
 export const featuredProjects = [
@@ -40,7 +35,7 @@ title: "Stock Management System",
 type: "MERN Stack Application",
 
 summary:
-"Full-stack inventory management system with JWT authentication and role-based access control built using the MERN stack.",
+"A MERN inventory management system featuring JWT authentication and role-based access control.",
 
 stack: [
 "MongoDB",
@@ -55,11 +50,11 @@ demo: LIVE_LINK_PLACEHOLDERS[0]
 },
 
 {
-title: "Full Stack CRUD Application",
+title: "Full-Stack CRUD Application",
 type: "Web Application",
 
 summary:
-"Responsive full-stack application implementing create, read, update, and delete operations using React, Express, and MongoDB.",
+"A responsive CRUD application for managing records with React, Express, and MongoDB.",
 
 stack: [
 "React",
@@ -77,11 +72,11 @@ title: "Abugida E-Learning Platform",
 type: "Learning Management System",
 
 summary:
-"Full-stack learning management system with authentication, course management, student progress tracking, and messaging features.",
+"A full-stack e-learning platform with user authentication, course management, student progress tracking, and messaging.",
 
 stack: [
 "React",
-"Tailwind",
+"Tailwind CSS",
 "Node.js",
 "Express",
 "MongoDB",
@@ -96,16 +91,57 @@ title: "Netflix Clone",
 type: "Web Application",
 
 summary:
-"Responsive Netflix clone built with React, featuring movie browsing.",
+"A responsive movie-browsing application built with React and the OMDb API.",
 stack: [
 "React",
 "CSS",
 "OMDb API"
 ],
 
-github: "https://github.com/zekeriyamuhammedhusen",
+github: "https://github.com/zekeriyamuhammedhusen/Netflix-clone",
 demo: LIVE_LINK_PLACEHOLDERS[3]
-}
+},
+{
+title: "Egeree Construction Management System",
+type: "Construction Management System",
+
+summary:
+"A role-based construction management platform for tracking project sites, assets, workforce payments, equipment hours, expenses, and approvals. Supports English and Afaan Oromo.",
+
+stack: [
+"React",
+"Vite",
+"Tailwind CSS",
+"Node.js",
+"Express",
+"MongoDB",
+"JWT"
+],
+
+github: "https://github.com/zekeriyamuhammedhusen/Egeree-construction",
+demo: LIVE_LINK_PLACEHOLDERS[4],
+},
+{
+title: "Real-Time Product Management System",
+type: "MERN Product Management Application",
+
+summary:
+"A full-stack product management app with role-based access, JWT authentication via HTTP-only cookies, and real-time updates using Socket.IO.",
+
+stack: [
+"React",
+"Vite",
+"Node.js",
+"Express",
+"MongoDB Atlas",
+"Mongoose",
+"Socket.IO",
+"JWT",
+"bcrypt"
+],
+
+demo: LIVE_LINK_PLACEHOLDERS[5]
+},
 
 ];
 
@@ -134,7 +170,7 @@ export const skills = {
     "MongoDB",
     "PostgreSQL",
     "Mongoose",
-    "SQL / NoSQL"
+    "SQL & NoSQL"
   ],
 
   Tools: [
@@ -155,19 +191,19 @@ export const skills = {
 
 export const focusPanels = [
   {
-    title: 'Development Focus',
-    value: 'Full-Stack Systems',
-    note: 'Building secure, database-driven web applications using MongoDB, Express, React, and Node.js.',
+    title: 'Full-stack development',
+    value: 'MERN applications',
+    note: 'Developing database-driven web applications with MongoDB, Express, React, and Node.js.',
   },
   {
-    title: 'Backend Engineering',
-    value: 'RESTful Architecture',
-    note: 'Designing robust API endpoints, secure JWT authentication schemes, and structured Mongoose schemas.',
+    title: 'Backend development',
+    value: 'APIs & data models',
+    note: 'Building REST APIs, implementing authentication, and modeling data with Mongoose.',
   },
   {
-    title: 'Frontend Quality',
-    value: 'Modern Fluid UI',
-    note: 'Creating highly interactive interfaces with optimized load times, responsiveness, and premium styling.',
+    title: 'Frontend development',
+    value: 'Responsive interfaces',
+    note: 'Designing clear, responsive React interfaces for desktop and mobile screens.',
   },
 ];
 

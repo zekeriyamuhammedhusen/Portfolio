@@ -8,7 +8,7 @@ const About = () => {
 
       <Reveal>
         <div className="section-heading">
-          <h2>About Me</h2>
+          <h2>About me</h2>
         </div>
       </Reveal>
 
@@ -16,23 +16,22 @@ const About = () => {
 
         <Reveal delay={100}>
           <div className="about-description glass-panel">
+            <span className="about-eyebrow">My background</span>
 
-            <p>
-              I am a Computer Science graduate from Wollo University with a strong
-              focus on full stack web development using the MERN stack
-              (MongoDB, Express.js, React.js, and Node.js).
+            <p className="about-lead">
+              I hold a Computer Science degree from Wollo University and focus
+              on full-stack development with MongoDB, Express, React, and Node.js.
             </p>
 
             <p>
-              I enjoy building scalable web applications, designing RESTful APIs,
-              and creating responsive user interfaces that deliver a smooth user
-              experience.
+              I enjoy taking ideas from concept to implementation, combining
+              REST APIs and data models with responsive user interfaces.
             </p>
 
             <p>
-              My projects include inventory management systems, CRUD web
-              applications, and full-stack learning management platforms with
-              authentication and role-based access control.
+              My portfolio includes inventory and product management systems, a
+              CRUD application, and an e-learning platform with authentication
+              and role-based access.
             </p>
 
           </div>
@@ -61,10 +60,10 @@ const About = () => {
             <div className="about-card glass-panel">
               <h3>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                What I Do
+                What I do
               </h3>
               <p>
-                Crafting clean single-page applications, constructing structured REST APIs, and building secure database models.
+                I build responsive React applications, well-structured REST APIs, and database-backed features.
               </p>
             </div>
 
@@ -74,8 +73,7 @@ const About = () => {
                 Mindset
               </h3>
               <p>
-                Always eager to learn new technologies, improve coding skills,
-                and contribute to real-world software projects.
+                I value curiosity, collaboration, and continuous learning, and enjoy applying them to practical software projects.
               </p>
             </div>
 

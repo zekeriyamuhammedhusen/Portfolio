@@ -6,8 +6,8 @@ import { navigateToSection, sectionRoutes } from "../utils/sectionNavigation";
 
 const Home = () => {
   const words = useMemo(() => [
-    `I AM ${portfolioMeta.name.toUpperCase().trim()}`,
-    `MERN STACK DEVELOPER`
+    `Hi, I'm ${portfolioMeta.name.trim()}`,
+    "MERN stack developer"
   ], []);
 
   const [displayText, setDisplayText] = useState("");
@@ -65,18 +65,18 @@ const Home = () => {
         </Reveal>
 
         <Reveal className="hero-left-reveal" delay={120}>
-          <div className="hero-left glass-panel">
+          <div className="hero-left">
 
             <div className="hero-badge">
               <span className="hero-badge-dot"></span>
-              Available for Junior Developer Roles
+              Open to junior developer opportunities
             </div>
 
             {/* Alternating Typewriter Header */}
-            <h2 className="hero-name">
+            <h1 className="hero-name">
               <span>{displayText}</span>
               <span className="typewriter-caret"></span>
-            </h2>
+            </h1>
 
             <p className="hero-location" style={{ marginTop: '1rem' }}>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ marginRight: '4px', color: 'var(--brand-light)' }}><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -102,7 +102,7 @@ const Home = () => {
                 className="btn-secondary"
                 onClick={(event) => navigateToSection(event, "contact")}
               >
-                Hire Me
+                Contact Me
               </a>
 
               <a
@@ -119,15 +119,15 @@ const Home = () => {
             <div className="hero-stats">
               <div className="hero-stat-card">
                 <span className="hero-stat-num">MERN</span>
-                <span className="hero-stat-label">Full Stack focus</span>
+                <span className="hero-stat-label">Full-stack development</span>
               </div>
               <div className="hero-stat-card">
-                <span className="hero-stat-num">4+</span>
-                <span className="hero-stat-label">Core Projects</span>
+                <span className="hero-stat-num">6</span>
+                <span className="hero-stat-label">Featured projects</span>
               </div>
               <div className="hero-stat-card">
                 <span className="hero-stat-num">CS</span>
-                <span className="hero-stat-label">Degree Holder</span>
+                <span className="hero-stat-label">Computer Science graduate</span>
               </div>
             </div>
 

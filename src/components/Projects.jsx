@@ -48,6 +48,23 @@ const renderProjectIcon = (title) => {
       </svg>
     );
   }
+
+  if (lowercaseTitle.includes('construction')) {
+    return (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6M3 8h18M12 4v4" />
+      </svg>
+    );
+  }
+
+  if (lowercaseTitle.includes('product') || lowercaseTitle.includes('management')) {
+    return (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+        <path d="m3 12 9 5 9-5M3 16l9 5 9-5" />
+      </svg>
+    );
+  }
   
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -62,9 +79,9 @@ const Projects = () => {
     <section className="section-wrap" id="projects">
       <Reveal>
         <div className="section-heading">
-          <h2>Portfolio Projects</h2>
+          <h2>Selected projects</h2>
           <p className="section-intro">
-            Built to demonstrate modern full-stack engineering skills, clean architecture, and responsive designs.
+            Selected work spanning full-stack applications, learning platforms, and responsive web experiences.
           </p>
         </div>
       </Reveal>
@@ -77,6 +94,9 @@ const Projects = () => {
               {/* Colored Card Banner with Icon */}
               <div className="project-banner">
                 <div className="project-banner-overlay"></div>
+                <span className="project-index" aria-hidden="true">
+                  PROJECT <span>{String(index + 1).padStart(2, '0')}</span>
+                </span>
                 <div className="project-banner-icon">
                   {renderProjectIcon(project.title)}
                 </div>

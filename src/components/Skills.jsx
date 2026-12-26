@@ -60,7 +60,7 @@ const Skills = () => {
         <div className="section-heading">
           <h2>Technical Skills</h2>
           <p className="section-intro">
-            Technologies, frameworks, and workflows I leverage to design, develop, and deploy full-stack systems.
+            Technologies and practices I use across frontend, backend, and database development.
           </p>
         </div>
       </Reveal>

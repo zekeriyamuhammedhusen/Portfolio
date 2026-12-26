@@ -30,7 +30,7 @@ const Contact = () => {
       })
       .catch(() => {
         setLoading(false);
-        alert("Message failed to send. Please try again.");
+        alert("        Unable to send your message. Please try again.");
       });
   };
 
@@ -39,9 +39,9 @@ const Contact = () => {
 
       <Reveal>
         <div className="section-heading">
-          <h2>Contact Me</h2>
+          <h2>Let's connect</h2>
           <p className="section-intro">
-            Get in touch. I am open to discussing junior developer roles, collaborations, and internship opportunities.
+            I'm open to junior developer roles and collaborative projects. If you're interested in working together, please get in touch.
           </p>
         </div>
       </Reveal>
@@ -52,9 +52,9 @@ const Contact = () => {
           <div className="contact-info glass-panel">
 
             <div>
-              <h3>Let's build something together</h3>
+              <h3>Get in touch</h3>
               <p>
-                If you have a project, full-time position, or collaboration in mind, feel free to drop a message. I will get back to you as soon as possible.
+                For roles, collaborations, or project inquiries, send me a message or use the contact details below.
               </p>
             </div>
 
@@ -115,7 +115,7 @@ const Contact = () => {
                   name="user_name"
                   id="user_name"
                   required
-                  placeholder="Your Name"
+                  placeholder="Your name"
                 />
               </div>
 
@@ -126,7 +126,7 @@ const Contact = () => {
                   name="user_email"
                   id="user_email"
                   required
-                  placeholder="your.email@example.com"
+                  placeholder="you@example.com"
                 />
               </div>
 
@@ -137,7 +137,7 @@ const Contact = () => {
                   id="message"
                   rows="4"
                   required
-                  placeholder="How can I help you?"
+                  placeholder="Briefly describe your project or opportunity."
                 ></textarea>
               </div>
 
@@ -155,7 +155,7 @@ const Contact = () => {
                     <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                     <polyline points="22 4 12 14.01 9 11.01" />
                   </svg>
-                  Thank you! Your message has been sent successfully.
+                  Thanks for reaching out. Your message has been sent successfully.
                 </p>
               )}
 

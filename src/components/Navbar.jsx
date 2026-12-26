@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from "react";
-import { portfolioMeta } from "../data/portfolioData";
 import SocialLinks from "./SocialLinks";
 import { navigateToSection, sectionRoutes } from "../utils/sectionNavigation";
 
@@ -61,7 +60,7 @@ const Navbar = () => {
           onClick={(event) => navigateToSection(event, "home", closeMenu)}
         >
           <span className="brand-dot" aria-hidden="true"></span>
-          {portfolioMeta.name}
+          zakdev
         </a>
 
         {/* Navigation Links */}
@@ -128,7 +127,7 @@ const Navbar = () => {
             className="nav-cta"
             onClick={(event) => navigateToSection(event, "contact", closeMenu)}
           >
-            Hire Me
+            Get in touch
           </a>
         </div>
 
